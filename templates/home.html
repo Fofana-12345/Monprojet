@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mon Blog</title>
+</head>
+<body>
+
+<h1>Liste des Articles</h1>
+
+{% for article in articles %}
+    <h2>{{ article.titre }}</h2>
+    <p>{{ article.contenu }}</p>
+{% endfor %}
+
+</body>
+</html>
